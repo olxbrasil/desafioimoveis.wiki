@@ -5,12 +5,7 @@ Além de importar os dados contidos nesses arquivos XML, também é necessário 
 ```
     <Imovel>
       <CodigoImovel>IN4CBP3679</CodigoImovel>
-      <TipoImovel>Apartamento</TipoImovel>
-      <Cidade>Rio de Janeiro</Cidade>
-      <Bairro>Barra da Tijuca</Bairro>
-      <AreaTotal>239</AreaTotal>
-      <QtdDormitorios>4</QtdDormitorios>
-      <QtdSuites>2</QtdSuites>
+      ... outros campos ...
       <Fotos>
         <Foto>
           <NomeArquivo>71001.jpg</NomeArquivo>
@@ -88,12 +83,13 @@ Além de importar os dados contidos nesses arquivos XML, também é necessário 
 
 Em sua grande maioria, um anúncio pode conter qualquer coisa entre 5 e 50 fotos.
 
-Como você projetaria um serviço responsável por fazer o download e tratamento dessas fotos?
-
-Escreva o código que implementa a solução projetada.
+Como você projetaria um serviço responsável por fazer o download e tratamento dessas fotos para serem exibidas em um site de classificados responsivo?
 
 Como você trataria exceções e erros?
 
-Como você escalaria esse serviço para fazer a importação de 1.000.000 anúncios por dia com uma média de 25 fotos cada um? Como você evitaria fazer o download de fotos já baixadas?
+Como você escalaria esse serviço para fazer a importação de 1.000.000 anúncios por dia com uma média de 25 fotos cada um? Como você evitaria fazer o download de fotos já baixadas? Como você otimizaria o tempo total desse processo?
+
+Escreva o código que implementa apenas o "core" da solução projetada e descreva os demais aspectos da arquitetura do serviço.
+
 
 
