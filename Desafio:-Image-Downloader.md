@@ -89,7 +89,8 @@ Como você trataria exceções e erros?
 
 Como você escalaria esse serviço para fazer a importação de 1.000.000 anúncios por dia com uma média de 25 fotos cada um? Como você evitaria fazer o download de fotos já baixadas? Como você otimizaria o tempo total desse processo?
 
-Escreva o código que implementa apenas o "core" da solução projetada e descreva os demais aspectos da arquitetura do serviço.
+Escreva o código (na linguagem e tecnologia de sua escolha) que implementa o "core" da solução projetada e descreva os demais aspectos da arquitetura do serviço em um README.
 
+Automatize o deploy do serviço em alguma plataforma PaaS como https://zeit.co/now, Heroku, etc.
 
-
+Bônus: escreva testes unitários e de integração que validem o funcionamento do código e da infraestrutura.
